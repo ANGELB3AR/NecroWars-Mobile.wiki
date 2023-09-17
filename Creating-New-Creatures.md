@@ -35,7 +35,12 @@ Step 10: Click the Add Event button
 Step 11: In the inspector, click the Function dropdown and select AnimationEventReceiver > Methods > InvokeAttackAnimationEvent()<br><br>
 ![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/4a618935-5f6a-4fc6-bff7-6357738ee9ac)
 
-## Finalizing the prefab
-
+## Finalizing the Prefab
+Step 1: Navigate to the creature prefab and double-click to enter the prefab<br>
+Step 2: Drag and drop the creature model prefab onto the prefab hierarchy<br><br>
+![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/2d7788f8-4035-49d6-ac4f-02a5c4c0639b)<br>
+Step 3: Adjust the scale of the model to relatively fit within the existing capsule collider component already on the prefab. This is the creature's hitbox.<br>
+**DONE!**<br>
+The creature is now available as a prefab to be put into the game. There are a few more steps to actually making the creature available inside the game. Please see the Adding Newly Created Creatures chapter for more information.
 
 
