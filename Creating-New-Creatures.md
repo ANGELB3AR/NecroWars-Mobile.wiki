@@ -1,7 +1,5 @@
-# Creating New Creatures
-
 This chapter outlines the steps required for the Game Designer to create new creatures to be added to the game.
-
+<br><br><br>
 ## Initial Creation
 **Step 1**: Navigate to the creature prefabs located at Assets/Prefabs/Creatures/0 - Prefabs. Create a prefab variant of the prefab named "Creature".<br><br>
 **Step 2**: Rename the new prefab variant "Creature_" + the name of the new creature (i.e. "Creature_Dragon")<br><br>
