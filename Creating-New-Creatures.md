@@ -26,6 +26,9 @@ Step 7: Navigate to the Base Creature folder located at Assets/Prefabs/Creatures
 Step 8: Look through the available asset packs and select an animation for each slot in the Override column<br><br>
 ![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/96691f77-1622-4295-a2bb-f6500b70b066)<br>
 **<u>IMPORTANT INFORMATION</u>**<br>
-
+Create a duplicate of each animation you use for a creature and store the creature's copy inside its folder. Use subfolders as needed to stay organized. If the creature will not have a bonus attack, leave the BonusAttack animation slot empty. The base animations are based on the Grunt creature and those animations can be reused by leaving the corresponding animation slot empty.<br>
+### Preparing the Attack Animation
+The way creatures are programmed requires a special method to be fired at the anticipated moment of impact on a creature's normal attack. You do NOT need to do this for bonus attacks as they are executed differently.<br>
+Step 9: 
 
 
