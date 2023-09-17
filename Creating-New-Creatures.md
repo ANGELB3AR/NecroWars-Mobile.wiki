@@ -8,7 +8,7 @@ Step 3: Navigate to the creature scripts located at Assets/Scripts/CreatureTypes
 
 Step 4: Open the new script. Delete the word "MonoBehaviour" and replace it with the word "Creature". Save and close the script.<br>
 Step 5: Navigate back to the new creature prefab. Drag and drop the new creature script onto the prefab object. For organizational purpose, please ensure the script is at the top of the inspector, just underneath the Transform component.<br>
-![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/321752fe-4dd1-43d7-b9ec-d7227d60b455)br>
+![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/321752fe-4dd1-43d7-b9ec-d7227d60b455)<br>
 
 
 
