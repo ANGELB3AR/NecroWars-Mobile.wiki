@@ -41,6 +41,6 @@ The way creatures are programmed requires a special method to be fired at the an
 ![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/2d7788f8-4035-49d6-ac4f-02a5c4c0639b)<br>
 **Step 3**: Adjust the scale of the model to relatively fit within the existing capsule collider component already on the prefab. This is the creature's hitbox.<br>
 **DONE!**<br><br>
-The creature is now available as a prefab to be put into the game. Customize the options on the custom creature component you created in Step 3 and the Health component There are a few more steps to actually making the creature available inside the game. Please see the Adding Newly Created Creatures chapter for more information.
+The creature is now available as a prefab to be put into the game. Customize the options on the custom creature component you created in Step 3 and the Health component. Talk to your Game Developer about adding custom bonus attacks and other customization options to your creature. There are a few more steps to actually making the creature available inside the game. Please see the Adding Newly Created Creatures chapter for more information.
 
 
