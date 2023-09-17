@@ -12,6 +12,20 @@ This chapter outlines the steps required for the Game Designer to create new cre
 **Step 5**: Navigate back to the new creature prefab. Drag and drop the new creature script onto the prefab object. For organizational purpose, please ensure the script is at the top of the inspector, just underneath the Transform component.<br><br>
 ![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/321752fe-4dd1-43d7-b9ec-d7227d60b455)<br>
 <br>
-## Model & Animations Setup
-Step 1: Create a new folder in Assets/Prefabs/Creatures and name it the name of the new creature (i.e. "Dragon")
-Step 2: 
+## Model & Animation Setup
+Step 1: Create a new folder in Assets/Prefabs/Creatures and name it the name of the new creature (i.e. "Dragon"). You will store all new prefabs for your creature in this folder. Use subfolders as needed to keep assets organized. <br>
+Step 2: Look through the available asset packs and select one to be the visual model of the new creature. Convert the model to an original prefab and move it to the creature folder. You can customize the look of the model as you see fit once it has been converted to an original prefab.<br>
+### Preparing the Model
+Step 3: Enter the model prefab and make the following changes. Remove ALL Collider components from the game object as well as its children.<br>
+Step 4: Navigate to the parent object of the model and remove all components except the Animator<br>
+Step 5: Add a component called Animation Event Receiver<br><br>
+![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/7b1291dd-fdb0-4f2f-a4f7-1d701021919d)<br>
+### Preparing the Animations
+Step 6: Inside the creature folder, create an Animation Override Controller. Name it "CreatureName_OverrideController" and replace "CreatureName" with the name of your creature.<br>
+Step 7: Navigate to the Base Creature folder located at Assets/Prefabs/Creatures/Base Creature. Find the Animation Controller named Creature_AnimController. Drag this into the Controller slot on the new Animation Override Controller you created in Step 6.<br>
+Step 8: Look through the available asset packs and select an animation for each slot in the Override column<br><br>
+![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/96691f77-1622-4295-a2bb-f6500b70b066)<br>
+**<u>IMPORTANT INFORMATION</u>**<br>
+
+
+
