@@ -11,7 +11,10 @@ This chapter outlines the steps required for the Game Designer to create new cre
 **Step 4**: Open the new script. Delete the word "MonoBehaviour" and replace it with the word "Creature". Save and close the script.<br><br>
 **Step 5**: Navigate back to the new creature prefab. Drag and drop the new creature script onto the prefab object. For organizational purpose, please ensure the script is at the top of the inspector, just underneath the Transform component.<br><br>
 ![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/321752fe-4dd1-43d7-b9ec-d7227d60b455)<br>
-<br>
+Step 6: Ensure the Components section is fully completed on every creature. Hover over the slots and a tooltip will assist you.<br><br>
+![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/6adc16ee-78ef-4e69-9914-2cdf73b9aa14)<br>
+
+
 ## Model & Animation Setup
 **Step 1**: Create a new folder in Assets/Prefabs/Creatures and name it the name of the new creature (i.e. "Dragon"). You will store all new prefabs for your creature in this folder. Use subfolders as needed to keep assets organized. <br><br>
 **Step 2**: Look through the available asset packs and select one to be the visual model of the new creature. Convert the model to an original prefab and move it to the creature folder. You can customize the look of the model as you see fit once it has been converted to an original prefab.<br><br>
