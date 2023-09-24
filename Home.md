@@ -1,6 +1,6 @@
 Welcome to the NecroWars-Mobile wiki!
 
 # Chapters
-1. ## [Creating New Creatures](https://github.com/ANGELB3AR/NecroWars-Mobile/wiki/Creating-New-Creatures-(UPDATED)#initial-creation)
-2. ## [Creating New Creature Models](https://github.com/ANGELB3AR/NecroWars-Mobile/wiki/Creating-Creature-Models#creating-creature-models)
-3. ## [Adding Newly Created Creatures to the Game](https://github.com/ANGELB3AR/NecroWars-Mobile/wiki/Adding-Newly-Created-Creatures-to-the-Game)
+1. [Creating New Creatures](https://github.com/ANGELB3AR/NecroWars-Mobile/wiki/Creating-New-Creatures-(UPDATED)#initial-creation)
+2. [Creating New Creature Models](https://github.com/ANGELB3AR/NecroWars-Mobile/wiki/Creating-Creature-Models#creating-creature-models)
+3. [Adding Newly Created Creatures to the Game](https://github.com/ANGELB3AR/NecroWars-Mobile/wiki/Adding-Newly-Created-Creatures-to-the-Game)
