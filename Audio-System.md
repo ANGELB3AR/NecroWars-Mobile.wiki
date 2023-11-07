@@ -18,10 +18,15 @@ Sound effects can now be added to each creature's normal attack and bonus attack
 To create a soundset, right-click > Create > SimpleSoundSystem > Soundset. Name it whatever makes sense and store it within the appropriate creature's folders under Game Components > Creatures > Creature Types. Add at least one clip to the soundset. You can add as many as you like and the creature will loop through them so it adds more variety to the attack audio.
 
 In the settings of the soundset object, please select the following:
+
 Mixer Group: Combat (Master)
+
 Volume Identifier: SFX (text field)
 
 ![image](https://github.com/ANGELB3AR/NecroWars-Mobile/assets/106122838/3e1e9c65-af81-44e4-aac2-b68be6045303)
 
+## UI
+Coming soon
 
 ## Mixer Groups
+Coming soon
