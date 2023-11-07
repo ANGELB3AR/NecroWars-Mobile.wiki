@@ -1,6 +1,8 @@
 # Imported Asset Packs
 It occurs to me that you may not be familiar with all the asset packs you have at your disposal. Here is a breakdown of each one with a brief description of its contents. These can all be found under the Imported Assets folder.
 
+## Descriptions
+
 **Everything Bundle**: These are all our Audio assets. There is a section for music and another for sound effects.
 
 **JMO Assets**: These are some VFX available for attack visuals
